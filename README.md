@@ -107,6 +107,7 @@ rime 輸入方案和配置列表
 
 - 上古漢語 Old Chinese
     - **21** [Hulenkius/RIME_OC_collections](https://github.com/Hulenkius/RIME_OC_collections) - RIME 上古漢語輸入方案集
+    - **0** [JykGuum/Ngraax-Old-Chinese](https://github.com/JykGuum/Ngraax-Old-Chinese) - 雅言（Ngraax）上古漢語 Rime 輸入方案（兩周之際口語基準，5,426 字／6,709 讀項／3,615 詞）
 - 中古漢語 Middle Chinese
     - **53** [ayaka14732/rime-tupa](https://github.com/ayaka14732/rime-tupa) - rime 切韻拼音輸入方案
     - **38** [biopolyhedron/rime-middle-chinese](https://github.com/biopolyhedron/rime-middle-chinese) - 中古漢語（切韻音系）全拼及三拼
