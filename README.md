@@ -313,3 +313,4 @@ rime 輸入方案和配置列表
 - **4** [sgalal/rime-symbolic](https://github.com/sgalal/rime-symbolic) - Symbolic input for Rime | Rime 符號輸入
 - **4** [sgalal/rime-symbolic-simp](https://github.com/sgalal/rime-symbolic-simp) - Symbolic input for rime (Simplified Chinese version) | rime 符號輸入（简化字版）
 - **0** [sgalal/rime-opencc-32bit-latest](https://github.com/sgalal/rime-opencc-32bit-latest) - Customize rime input schemata to use the latest OpenCC dictionaries (32-bit)
+- **0** [Godalin/rime-schema-cycle](https://github.com/Godalin/rime-schema-cycle) - Rime 方案切換插件，輕按 Shift 可在原方案與指定方案之間往返，按 Ctrl + Shift 可依序切換多個方案。
